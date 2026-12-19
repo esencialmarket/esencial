@@ -63,7 +63,7 @@ class EsencialFooter extends HTMLElement {
               <ul class="footer-contact">
                 <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/51937296363?text=%F0%9F%8C%90%20*%5BWEB%20ESENCIAL%20%C2%B7%20PIE%20DE%20P%C3%81GINA%5D*%20Hola%20Minimarket%20ESENCIAL%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">937 296 363</a></li>
                 <li><i class="fa-solid fa-motorcycle"></i> Delivery en Trujillo, La Libertad</li>
-                <li><i class="fa-solid fa-clock"></i> Lun - Dom: 7:00 AM - 10:00 PM</li>
+                <li><i class="fa-solid fa-clock"></i> Lun - Dom: 7:00 AM - 7:00 PM</li>
               </ul>
             </div>
           </div>

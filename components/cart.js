@@ -84,7 +84,7 @@ class EsencialCart extends HTMLElement {
             <button type="button" class="modal-close-btn" data-close-modal aria-label="Cerrar">&times;</button>
           </div>
           <div class="modal-body" style="padding: 16px;">
-            <img src="images/banner-esencial.jpg" alt="Banner oficial de Minimarket ESENCIAL" />
+            <img src="images/banner-esencial.jpg?v=20261219" alt="Banner oficial de Minimarket ESENCIAL" />
           </div>
         </div>
       </div>
