@@ -8,9 +8,9 @@
 class EsencialWhatsApp extends HTMLElement {
   connectedCallback() {
     const label = this.getAttribute("label") || "¡Pide por WhatsApp!";
-    const phone = this.getAttribute("phone") || "51926292514";
+    const phone = this.getAttribute("phone") || "51937296363";
     const text = encodeURIComponent(
-      this.getAttribute("message") || "Hola Minimarket ESENCIAL, quiero hacer un pedido"
+      this.getAttribute("message") || "🌐 *[WEB ESENCIAL · BOTÓN WHATSAPP]*\nHola Minimarket ESENCIAL, quiero hacer un pedido."
     );
 
     this.innerHTML = `

@@ -35,7 +35,7 @@ class EsencialHeader extends HTMLElement {
             <span class="top-bar-item"><i class="fa-regular fa-clock"></i> Lun - Dom: 7:00 am - 10:00 pm</span>
             <span class="top-bar-item">
               <i class="fa-brands fa-whatsapp"></i>
-              <a href="https://wa.me/51926292514?text=Hola%20Minimarket%20ESENCIAL%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">926 292 514</a>
+              <a href="https://wa.me/51937296363?text=%F0%9F%8C%90%20*%5BWEB%20ESENCIAL%20%C2%B7%20CABECERA%5D*%20Hola%20Minimarket%20ESENCIAL%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">937 296 363</a>
             </span>
           </div>
         </div>

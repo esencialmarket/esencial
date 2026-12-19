@@ -4,8 +4,8 @@
 
 window.ESENCIAL_CONFIG = {
   businessName: "Minimarket ESENCIAL",
-  phoneDisplay: "926 292 514",
-  phoneWhatsApp: "51926292514",
+  phoneDisplay: "937 296 363",
+  phoneWhatsApp: "51937296363",
   deliveryZone: "Trujillo, La Libertad",
   schedule: "Lun - Dom: 7:00 AM - 10:00 PM",
   freeDeliveryMin: 50.00

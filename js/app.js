@@ -600,7 +600,7 @@
     const subtotal = (prod.precio * state.quickViewQty).toFixed(2);
     const ahorro = prod.precioAnterior ? ((prod.precioAnterior - prod.precio) * state.quickViewQty).toFixed(2) : null;
     const directWaMsg = encodeURIComponent(
-      `👋 ¡Hola Minimarket ESENCIAL! Quisiera pedir ${state.quickViewQty} unidad(es) de *${prod.nombre}* (S/ ${subtotal}) con delivery en Trujillo.`
+      `🌐 *[WEB ESENCIAL · PEDIDO RÁPIDO]*\n👋 ¡Hola Minimarket ESENCIAL! Quisiera pedir ${state.quickViewQty} unidad(es) de *${prod.nombre}* (S/ ${subtotal}) con delivery en Trujillo.`
     );
     const directWaUrl = `https://wa.me/${window.ESENCIAL_CONFIG.phoneWhatsApp}?text=${directWaMsg}`;
 
@@ -821,7 +821,7 @@
 
       const motivoLabel = motivo.options[motivo.selectedIndex].text;
       const waText = encodeURIComponent(
-        `👋 ¡Hola *${window.ESENCIAL_CONFIG.businessName}*!\n👤 *Nombre:* ${nombre.value.trim()}\n📞 *Teléfono:* ${telefono.value.trim()}\n📌 *Motivo:* ${motivoLabel}\n💬 *Mensaje:* ${mensaje.value.trim()}`
+        `🌐 *[WEB ESENCIAL · FORMULARIO CONTACTO]*\n👋 ¡Hola *${window.ESENCIAL_CONFIG.businessName}*!\n👤 *Nombre:* ${nombre.value.trim()}\n📞 *Teléfono:* ${telefono.value.trim()}\n📌 *Motivo:* ${motivoLabel}\n💬 *Mensaje:* ${mensaje.value.trim()}`
       );
       const waUrl = `https://wa.me/${window.ESENCIAL_CONFIG.phoneWhatsApp}?text=${waText}`;
 
@@ -945,7 +945,8 @@
         prodInput.classList.remove("invalid");
         if (errEl) errEl.classList.remove("visible");
 
-        let msg = `👋 ¡Hola *${window.ESENCIAL_CONFIG.businessName}*! Estoy buscando un producto que no vi en el catálogo:\n\n`;
+        let msg = `🌐 *[WEB ESENCIAL · PRODUCTO SOLICITADO]*\n`;
+        msg += `👋 ¡Hola *${window.ESENCIAL_CONFIG.businessName}*! Estoy buscando un producto que no vi en el catálogo:\n\n`;
         msg += `🔎 *Producto:* ${prodName}\n`;
         if (qtyInput.value.trim()) msg += `📦 *Cantidad:* ${qtyInput.value.trim()}\n`;
         if (nameInput.value.trim()) msg += `👤 *Nombre:* ${nameInput.value.trim()}\n`;
