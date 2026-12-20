@@ -10,7 +10,7 @@ class EsencialWhatsApp extends HTMLElement {
     const label = this.getAttribute("label") || "¡Pide por WhatsApp!";
     const phone = this.getAttribute("phone") || "51937296363";
     const text = encodeURIComponent(
-      this.getAttribute("message") || "🌐 *[WEB ESENCIAL · BOTÓN WHATSAPP]*\nHola Minimarket ESENCIAL, quiero hacer un pedido."
+      this.getAttribute("message") || "[Web ESENCIAL] ¡Hola! Quiero hacer un pedido."
     );
 
     this.innerHTML = `

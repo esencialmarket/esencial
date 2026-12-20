@@ -105,8 +105,8 @@
 
     buildWhatsAppCheckoutUrl(direccion = "", clienteNombre = "") {
       const cfg = window.ESENCIAL_CONFIG;
-      let msg = `🌐 *[WEB ESENCIAL · CARRITO DE COMPRAS]*\n`;
-      msg += `👋 ¡Hola *${cfg.businessName}*! Deseo realizar el siguiente pedido con delivery en ${cfg.deliveryZone}:\n\n`;
+      let msg = `[Web ESENCIAL]\n`;
+      msg += `👋 ¡Hola! Deseo realizar el siguiente pedido con delivery en ${cfg.deliveryZone}:\n\n`;
 
       this.items.forEach((item, index) => {
         const sub = (item.product.precio * item.cantidad).toFixed(2);

@@ -350,7 +350,7 @@
     const discountPct = prod.precioAnterior
       ? Math.round(((prod.precioAnterior - prod.precio) / prod.precioAnterior) * 100)
       : 0;
-    const delay = Math.min(idx * 55, 330);
+    const delay = Math.min((idx % 8) * 35, 210);
 
     return `
       <article class="product-card" data-id="${prod.id}" data-reveal style="--reveal-delay:${delay}ms;">
@@ -469,6 +469,16 @@
   /* ===================== PÁGINA CATÁLOGO ===================== */
   function initCatalogPage() {
     if (!els.productsGrid) return;
+
+    // Renderizar dinámicamente todas las categorías disponibles en #categoryPills
+    if (els.categoryPills && Array.isArray(window.ESENCIAL_CATEGORIES)) {
+      els.categoryPills.innerHTML =
+        `<button type="button" class="cat-pill active" data-category="todos">Todos (${window.ESENCIAL_PRODUCTS.length})</button>` +
+        window.ESENCIAL_CATEGORIES.map((c) => {
+          const cnt = window.ESENCIAL_PRODUCTS.filter((p) => p.categoria === c.id).length;
+          return `<button type="button" class="cat-pill" data-category="${c.id}">${c.emoji} ${c.nombre} (${cnt})</button>`;
+        }).join("");
+    }
 
     const params = new URLSearchParams(window.location.search);
     const catParam = params.get("cat");
@@ -600,7 +610,7 @@
     const subtotal = (prod.precio * state.quickViewQty).toFixed(2);
     const ahorro = prod.precioAnterior ? ((prod.precioAnterior - prod.precio) * state.quickViewQty).toFixed(2) : null;
     const directWaMsg = encodeURIComponent(
-      `🌐 *[WEB ESENCIAL · PEDIDO RÁPIDO]*\n👋 ¡Hola Minimarket ESENCIAL! Quisiera pedir ${state.quickViewQty} unidad(es) de *${prod.nombre}* (S/ ${subtotal}) con delivery en Trujillo.`
+      `[Web ESENCIAL]\n👋 ¡Hola! Quisiera pedir ${state.quickViewQty} unidad(es) de *${prod.nombre}* (S/ ${subtotal}) con delivery en Trujillo.`
     );
     const directWaUrl = `https://wa.me/${window.ESENCIAL_CONFIG.phoneWhatsApp}?text=${directWaMsg}`;
 
@@ -821,7 +831,7 @@
 
       const motivoLabel = motivo.options[motivo.selectedIndex].text;
       const waText = encodeURIComponent(
-        `🌐 *[WEB ESENCIAL · FORMULARIO CONTACTO]*\n👋 ¡Hola *${window.ESENCIAL_CONFIG.businessName}*!\n👤 *Nombre:* ${nombre.value.trim()}\n📞 *Teléfono:* ${telefono.value.trim()}\n📌 *Motivo:* ${motivoLabel}\n💬 *Mensaje:* ${mensaje.value.trim()}`
+        `[Web ESENCIAL]\n👋 ¡Hola!\n👤 *Nombre:* ${nombre.value.trim()}\n📞 *Teléfono:* ${telefono.value.trim()}\n📌 *Motivo:* ${motivoLabel}\n💬 *Mensaje:* ${mensaje.value.trim()}`
       );
       const waUrl = `https://wa.me/${window.ESENCIAL_CONFIG.phoneWhatsApp}?text=${waText}`;
 
@@ -945,8 +955,8 @@
         prodInput.classList.remove("invalid");
         if (errEl) errEl.classList.remove("visible");
 
-        let msg = `🌐 *[WEB ESENCIAL · PRODUCTO SOLICITADO]*\n`;
-        msg += `👋 ¡Hola *${window.ESENCIAL_CONFIG.businessName}*! Estoy buscando un producto que no vi en el catálogo:\n\n`;
+        let msg = `[Web ESENCIAL]\n`;
+        msg += `👋 ¡Hola! Estoy buscando un producto que no vi en el catálogo:\n\n`;
         msg += `🔎 *Producto:* ${prodName}\n`;
         if (qtyInput.value.trim()) msg += `📦 *Cantidad:* ${qtyInput.value.trim()}\n`;
         if (nameInput.value.trim()) msg += `👤 *Nombre:* ${nameInput.value.trim()}\n`;

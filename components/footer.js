@@ -30,7 +30,7 @@ class EsencialFooter extends HTMLElement {
                 Todo lo que necesitas, en un solo lugar. Abarrotes, lácteos, bebidas y productos para tu hogar con delivery rápido y seguro en Trujillo, La Libertad.
               </p>
               <div class="footer-socials">
-                <a href="https://wa.me/51937296363?text=%F0%9F%8C%90%20*%5BWEB%20ESENCIAL%20%C2%B7%20PIE%20DE%20P%C3%81GINA%5D*%20Hola%20Minimarket%20ESENCIAL%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://wa.me/51937296363?text=%5BWeb%20ESENCIAL%5D%20%C2%A1Hola!%20Quiero%20hacer%20una%20consulta." target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
                 <a href="https://www.facebook.com/EsencialMarket/about?locale=es_LA" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
                 <a href="https://www.tiktok.com/@esencial.market?lang=es" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
               </div>
@@ -49,19 +49,20 @@ class EsencialFooter extends HTMLElement {
             <div class="footer-col">
               <h4>Categorías</h4>
               <ul class="footer-links">
+                <li><a href="catalogo.html?cat=abarrotes">Abarrotes</a></li>
+                <li><a href="catalogo.html?cat=conservas">Conservas y Embutidos</a></li>
+                <li><a href="catalogo.html?cat=frutas">Frutas y Verduras</a></li>
                 <li><a href="catalogo.html?cat=lacteos">Lácteos y Huevos</a></li>
-                <li><a href="catalogo.html?cat=abarrotes">Abarrotes y Despensa</a></li>
-                <li><a href="catalogo.html?cat=bebidas">Bebidas y Jugos</a></li>
-                <li><a href="catalogo.html?cat=limpieza">Limpieza y Hogar</a></li>
-                <li><a href="catalogo.html?cat=snacks">Snacks y Golosinas</a></li>
-                <li><a href="catalogo.html?cat=panaderia">Panadería y Desayuno</a></li>
+                <li><a href="catalogo.html?cat=bebidas">Bebidas</a></li>
+                <li><a href="catalogo.html?cat=galletas">Galletas y Chocolates</a></li>
+                <li><a href="catalogo.html?cat=limpieza">Limpieza e Higiene</a></li>
               </ul>
             </div>
 
             <div class="footer-col">
               <h4>Atención y Delivery</h4>
               <ul class="footer-contact">
-                <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/51937296363?text=%F0%9F%8C%90%20*%5BWEB%20ESENCIAL%20%C2%B7%20PIE%20DE%20P%C3%81GINA%5D*%20Hola%20Minimarket%20ESENCIAL%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">937 296 363</a></li>
+                <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/51937296363?text=%5BWeb%20ESENCIAL%5D%20%C2%A1Hola!%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">937 296 363</a></li>
                 <li><i class="fa-solid fa-motorcycle"></i> Delivery en Trujillo, La Libertad</li>
                 <li><i class="fa-solid fa-clock"></i> Lun - Dom: 7:00 AM - 7:00 PM</li>
               </ul>

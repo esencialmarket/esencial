@@ -19,7 +19,7 @@ class EsencialCart extends HTMLElement {
         </div>
 
         <div class="free-shipping-bar" id="freeShippingBar">
-          <div id="freeShippingText">¡Envío GRATIS desde S/ 50.00!</div>
+          <div id="freeShippingText">¡Envío GRATIS desde S/ 100.00!</div>
           <div class="shipping-progress-track">
             <div class="shipping-progress-fill" id="freeShippingFill"></div>
           </div>
