@@ -70,6 +70,10 @@ class EsencialHeader extends HTMLElement {
           </nav>
 
           <div class="nav-actions">
+            <a href="catalogo.html#catalogSearch" class="mobile-search-btn" title="Buscar productos" aria-label="Buscar productos">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </a>
+
             <button type="button" class="btn-cart" id="openCartBtn" title="Ver mi carrito" aria-label="Abrir carrito de compras">
               <i class="fa-solid fa-basket-shopping"></i>
               <span class="cart-badge" id="cartBadge">0</span>

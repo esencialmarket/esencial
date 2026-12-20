@@ -33,6 +33,8 @@
     els.mobileMenuIcon = document.getElementById("mobileMenuIcon");
     els.cartBtn = document.getElementById("openCartBtn");
     els.cartBadge = document.getElementById("cartBadge");
+    els.mobileCartBtn = document.getElementById("mobileOpenCartBtn");
+    els.mobileCartBadge = document.getElementById("mobileCartBadge");
 
     els.categoriesGrid = document.getElementById("categoriesGrid");
     els.homeFilterTabs = document.getElementById("homeFilterTabs");
@@ -173,14 +175,23 @@
   }
 
   /* ===================== FLY-TO-CART CURVO ===================== */
+  function getVisibleCartTarget() {
+    if (els.mobileCartBtn && window.innerWidth <= 768) {
+      const circle = els.mobileCartBtn.querySelector(".app-tab-cart-circle");
+      if (circle && circle.getBoundingClientRect().width > 0) return circle;
+    }
+    return els.cartBtn;
+  }
+
   function animateFlyToCart(sourceImgEl) {
-    if (prefersReducedMotion || !sourceImgEl || !els.cartBtn) {
+    const targetCart = getVisibleCartTarget();
+    if (prefersReducedMotion || !sourceImgEl || !targetCart) {
       bounceCartButton();
       return;
     }
 
     const imgRect = sourceImgEl.getBoundingClientRect();
-    const cartRect = els.cartBtn.getBoundingClientRect();
+    const cartRect = targetCart.getBoundingClientRect();
     if (!imgRect.width || !cartRect.width) {
       bounceCartButton();
       return;
@@ -235,11 +246,16 @@
   }
 
   function bounceCartButton() {
-    if (!els.cartBtn) return;
-    els.cartBtn.classList.remove("cart-bounce");
-    void els.cartBtn.offsetWidth;
-    els.cartBtn.classList.add("cart-bounce");
-    setTimeout(() => els.cartBtn.classList.remove("cart-bounce"), 580);
+    const targets = [
+      els.cartBtn,
+      els.mobileCartBtn ? els.mobileCartBtn.querySelector(".app-tab-cart-circle") : null
+    ].filter(Boolean);
+    targets.forEach((btn) => {
+      btn.classList.remove("cart-bounce");
+      void btn.offsetWidth;
+      btn.classList.add("cart-bounce");
+      setTimeout(() => btn.classList.remove("cart-bounce"), 580);
+    });
   }
 
   /* ===================== SCROLL REVEAL + CONTADORES ===================== */
@@ -690,6 +706,10 @@
       els.cartBadge.textContent = totalItems;
       els.cartBadge.classList.toggle("visible", totalItems > 0);
     }
+    if (els.mobileCartBadge) {
+      els.mobileCartBadge.textContent = totalItems;
+      els.mobileCartBadge.classList.toggle("visible", totalItems > 0);
+    }
 
     if (!els.cartBody || !els.cartFooter) return;
 
@@ -899,6 +919,7 @@
     });
 
     if (els.cartBtn) els.cartBtn.addEventListener("click", openCart);
+    if (els.mobileCartBtn) els.mobileCartBtn.addEventListener("click", openCart);
     const closeCartBtn = document.getElementById("closeCartBtn");
     if (closeCartBtn) closeCartBtn.addEventListener("click", closeCart);
     if (els.cartOverlay) els.cartOverlay.addEventListener("click", closeCart);

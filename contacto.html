@@ -2,15 +2,20 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Contacto y Pedidos | Minimarket ESENCIAL — Delivery Trujillo</title>
   <meta name="description" content="Comunícate con Minimarket ESENCIAL para pedidos y delivery rápido en Trujillo, La Libertad por WhatsApp al 937 296 363." />
+  <meta name="theme-color" content="#008FE6" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="images/icon-192.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Pacifico&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <link rel="stylesheet" href="css/styles.css?v=20261219c" />
+  <link rel="stylesheet" href="css/styles.css?v=20261220" />
 </head>
 <body>
 
@@ -155,15 +160,17 @@
   <!-- Sin <esencial-whatsapp> aquí para no repetir botones de WhatsApp en Contacto -->
   <esencial-footer></esencial-footer>
   <esencial-cart></esencial-cart>
+  <esencial-mobile-nav active="contacto"></esencial-mobile-nav>
 
   <!-- Componentes Web (archivos independientes) -->
-  <script defer src="components/header.js?v=20261219c"></script>
-  <script defer src="components/footer.js?v=20261219c"></script>
-  <script defer src="components/cart.js?v=20261219c"></script>
+  <script defer src="components/header.js?v=20261220"></script>
+  <script defer src="components/footer.js?v=20261220"></script>
+  <script defer src="components/cart.js?v=20261220"></script>
+  <script defer src="components/mobile-nav.js?v=20261220"></script>
 
   <!-- Datos y lógica del sitio -->
-  <script defer src="js/products.js?v=20261219c"></script>
-  <script defer src="js/cart.js?v=20261219c"></script>
-  <script defer src="js/app.js?v=20261219c"></script>
+  <script defer src="js/products.js?v=20261220"></script>
+  <script defer src="js/cart.js?v=20261220"></script>
+  <script defer src="js/app.js?v=20261220"></script>
 </body>
 </html>
